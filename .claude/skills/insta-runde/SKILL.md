@@ -109,3 +109,17 @@ Wie `insta-dm-schauen` Ablauf 3: nur die Vorschau der Chatliste lesen, **Chats n
 - Max stoppt alles mit B4 = `STOPP` in der Sheet, auch vom Handy.
 - Eine Runde ändert keine Vault-Datei. Fragt ein Hook trotzdem nach dem Auftrags-Typ: `vault` (keine Kette).
 - Nie zwei Sender gleichzeitig: solange eine andere Session (z.B. die alte Cowork-Session) noch eigene Runden plant, darf diese hier nicht laufen.
+
+## Einrichtung (einmalig, am PC)
+
+Startsatz für Max in einer neuen Session im Vault-Ordner am PC: **„Richte den Skill insta-runde ein.“** Dann diese Schritte, offene Entscheidungen per Popup an Max:
+
+1. `git pull` im Vault, diesen Skill lesen.
+2. Max' Übergabe-Datei `C:\Users\maxlk\Downloads\CLAUDE.md` (aus der Cowork-Zeit) gegen diesen Skill abgleichen. Technik, die dort steht und hier fehlt oder anders ist (Scan, Klickpunkte, Account-Wechsel, Text-Prüfung), hier einarbeiten. Widersprüche Max zeigen, nicht selbst entscheiden.
+3. Werkzeug-Check: welcher Weg startet je Lauf eine **frische** Session am PC, die Claude in Chrome und den Google-Sheets-Connector hat? Der Reihe nach probieren: (a) geplante Aufgabe mit neuer Session je Lauf aus Claude Code am PC, (b) falls die kein Chrome hat: frische Cowork-Session je Lauf, (c) Windows-Aufgabenplanung mit `claude --chrome -p` im Vault-Ordner. Probelauf nur mit Schritt 0 der Runde, nichts senden.
+4. Alte Cowork-Runden beenden, erst nach Max' OK und nur, wenn gerade keine Cowork-Runde läuft: geplante Aufgaben der Session „Google Sheets Instagram Status“ löschen, der Session per Nachricht sagen, dass sie keine Runden mehr plant.
+5. Steuerung B13/B14 prüfen. Leer heißt: diese Runde schickt für den Account nichts. Startzeit der letzten Cowork-Runde eintragen (Cowork-Meldung oder Max fragen).
+6. Geplante Aufgabe anlegen: 09:07, 12:07, 15:07, 18:07, 21:07 (Europe/Berlin), Modell sonnet, Prompt „Skill insta-runde, Ablauf B, genau eine Runde“.
+7. Erste echte Runde unter Aufsicht von Max, danach Sheet, Verlauf und Steuerung prüfen.
+8. Hub: neue Automatik in `C:\Claude\projekte\hub\hub_config.json` (`mock_loops`) eintragen, dann `.\hot_reload.ps1`.
+9. Daily Note ergänzen, Vault pushen.
