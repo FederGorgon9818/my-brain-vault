@@ -123,3 +123,5 @@ Startsatz für Max in einer neuen Session im Vault-Ordner am PC: **„Richte den
 7. Erste echte Runde unter Aufsicht von Max, danach Sheet, Verlauf und Steuerung prüfen.
 8. Hub: neue Automatik in `C:\Claude\projekte\hub\hub_config.json` (`mock_loops`) eintragen, dann `.\hot_reload.ps1`.
 9. Daily Note ergänzen, Vault pushen.
+
+**Stand 30.11.2026, 19:45 (Cloud-Session):** Schritt 1 und 5 erledigt (Main B13 29.11. 21:12 mit 15 DMs, Zweit B14 29.11. 23:20 mit 11 DMs, beide fällig, B4 `AN`, B5 und B6 leer, Sheet-Connector aus der Cloud geprüft). Schritt 4 erledigt bis auf eins: Cowork sendet und plant nichts mehr, geplante Aufgaben gibt es keine, nach der ersten neuen Runde bekommt die Cowork-Session „Google Sheets Instagram Status“ noch eine kurze Abschluss-Nachricht. Am 30.11. ist noch keine DM rausgegangen, laut Cowork hat Zweit kaum noch Kandidaten außer geflaggten. Offen und nur am PC: Schritte 2, 3, 6, 7, 8. Die Cloud kommt weder an `C:\Users\maxlk\Downloads` noch an Chrome (Remote Control gibt die PC-Ordner nicht frei).
