@@ -74,9 +74,7 @@ B6 = `PC-Runde seit dd.mm.yyyy hh:mm`, danach B6 neu lesen. Steht dort etwas and
 
 1. **Fällig?** B13 (Main) bzw. B14 (Zweit) leer: Account überspringen, Meldung „letzte Runde unbekannt, bitte in Steuerung eintragen“. Jetzt früher als letzte Runde + B10 Stunden minus 10 Minuten: überspringen. (10 Minuten Toleranz, sonst scheitert der feste 3-Stunden-Takt an Sekunden.)
 2. **Runde zählen, bevor gesendet wird:** B = jetzt (Serial mit Uhrzeit), C = 0. Bricht die Session ab, zählt die Runde trotzdem.
-3. **Kandidaten:** Accounts mit G = Account und C = `Angefragt` oder `Gefolgt`, deren Username nicht in Steuerung!A17:A steht. Reihenfolge in zwei Stufen (Entscheidung Max, 30.11.2026):
-   - **Stufe 1:** D ab 25.11.2026 (Serial ≥ 46351), in Sheet-Reihenfolge (bei Main also ab m1lo.68, dann die vom 29.11.).
-   - **Stufe 2, erst wenn Stufe 1 leer ist:** der Altbestand mit D vor 25.11.2026 (bei Main sababl995 … max.siebendrei, 13. bis 23.11.), ebenfalls in Sheet-Reihenfolge. Die waren vor dem 30.11. nicht Teil der Runden, Max hat sie für danach freigegeben.
+3. **Kandidaten:** Accounts mit G = Account und C = `Angefragt` oder `Gefolgt`, deren Username nicht in Steuerung!A17:A steht. Reihenfolge: **Sheet-Reihenfolge, also älteste Einträge zuerst** (Entscheidung Max, 01.12.2026). Nicht nach Spalte D sortieren, D ändert sich bei jedem Status-Wechsel (z.B. Angefragt → Gefolgt). Der Main-Altbestand vom 13. bis 23.11. (56 Accounts, sababl995 … max.siebendrei) hat Max absichtlich übersprungen, er steht seit 01.12. komplett in „Nicht anschreiben“ und bekommt nie eine DM.
 4. **Account wechseln** falls nötig: `https://www.instagram.com/direct/inbox/`, oben links auf den Account-Namen im Header klicken (etwa x 130 / y 46 bei ~991 px Breite), Dialog „Konto wechseln“, gewünschten Account anklicken. Die Reihenfolge im Dialog wechselt, deshalb vorher ein Screenshot mit `scale: 0.4`. Aktiven Account prüfen per Zoom auf den Header oder JS `document.body.innerText.slice(0,20)`. Kommt die Login-Seite: das gespeicherte Konto in der Liste anklicken. **Nie ein Passwort tippen, nie einen Code eingeben.** Klappt es nicht: Not-Aus (Abschnitt 3).
 5. **Scan vor dem Senden**, bis 15 sendbare gefunden sind. Ohne Neuladen per SPA-Navigation, Ergebnis in `localStorage`. Der JS-Aufruf darf nicht länger als 45 s blockieren: async starten, dann mit `wait` warten und `localStorage._scan` auslesen, bis `localStorage._scandone == '1'`.
    ```js
@@ -101,6 +99,7 @@ B6 = `PC-Runde seit dd.mm.yyyy hh:mm`, danach B6 neu lesen. Steht dort etwas and
    - `MENU` = privat, über „…“ (Optionen) → „Nachricht senden“, landet bei der Person unter Anfragen: sendbar, Verlauf-Tag `[Browser, Anfrage]`.
    - `NO` = nimmt keine Anfragen an: in „Nicht anschreiben“ eintragen, Grund `Kein Nachricht-Button beim Scan (NOMSG)`.
    - `?` = Profil-Header nie erschienen: Profil einzeln öffnen und ansehen. „Seite nicht verfügbar“: C = `Entfernt`, Verlauf `<alt> → Entfernt (Profil nicht gefunden)`. Sonst bei der nächsten Runde erneut versuchen.
+   - **Falle (01.12.2026):** Nach einem gelöschten Profil („Diese Seite ist leider nicht verfügbar“) funktioniert die SPA-Navigation nicht mehr, alle folgenden Namen landen dann fälschlich auf `?`. Deshalb: sobald `?` auftaucht oder die Seite „nicht verfügbar“ zeigt, Seite per `navigate` neu laden und ab dem nächsten Namen weiterscannen. Manche Profile lösen auch ein komplettes Neuladen aus, der JS-Aufruf bricht dann mit „Inspected target navigated“ ab. Der Zwischenstand steht in `localStorage._scan`, einfach mit den restlichen Namen neu starten. Lange Scans lieber in Häppchen von etwa 8 Namen je JS-Aufruf.
    - NOMSG-Einträge, die älter als 7 Tage sind, einmal neu scannen (Anfrage kann inzwischen angenommen sein). Jetzt sendbar: Zeile in „Nicht anschreiben“ per `deleteRange` A:D entfernen und normal mitnehmen.
 6. **Senden, eine Person nach der anderen**, Schritte a bis f in einem `browser_batch` (ein JS-Fehler stoppt den Batch von selbst):
    - a. `navigate` → `https://www.instagram.com/<username>/`
@@ -114,9 +113,14 @@ B6 = `PC-Runde seit dd.mm.yyyy hh:mm`, danach B6 neu lesen. Steht dort etwas and
       if(!b)throw new Error('NOMSG');}
      b.click();await S(5000);
      const t=document.querySelector('[contenteditable=true][role=textbox]');
-     if(!t)throw new Error('NOBOX');if(t.innerText.trim())throw new Error('NOTEMPTY');t.focus();'READY '+location.pathname
+     if(!t)throw new Error('NOBOX');if(t.innerText.trim())throw new Error('NOTEMPTY');
+     const tb=t.getBoundingClientRect();
+     const prior=[...document.querySelectorAll('div[dir=auto]')].filter(e=>{const r=e.getBoundingClientRect();return !t.contains(e)&&e.innerText.trim()&&r.width>0&&r.y<tb.y&&r.y>90&&r.x>=tb.x-120&&r.right<=tb.right+80});
+     if(prior.length)throw new Error('HASCHAT '+prior.length);
+     t.focus();'READY '+location.pathname
      ```
      `NOTEMPTY` heißt: im Feld steht schon ein Entwurf, nicht senden, Person überspringen und melden.
+     `HASCHAT` heißt: mit der Person läuft schon ein Chat (Max hat selbst geschrieben, Fall philip.stph am 01.12.). Nie die Vorlage hineinschicken. Person überspringen, in „Nicht anschreiben“ eintragen (Grund `Chat lief schon, Max schreibt selbst`), in der Meldung nennen. Die Prüfung ist am 01.12. getestet: leerer Chat 0, bestehender Chat > 0, für Profil-Mini-Chat und `/direct/t/`.
    - c. Text ist F dieser Zeile, exakt (nur diese Zeilen aus F lesen, siehe Token-Falle). Mit `computer` → `type` Zeile für Zeile tippen, dazwischen `key` `shift+Return`, vor der letzten Zeile `shift+Return shift+Return`.
    - d. JS-Check vor dem Absenden (7 Textzeilen, Anrede, Schluss):
      ```js
