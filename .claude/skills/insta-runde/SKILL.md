@@ -46,9 +46,9 @@ Der ältere claude.ai-Skill `insta-dm-schauen` gilt nur noch für „Antworten p
 1. **Account klären:** Main (`maxkh_o`) oder Zweit (`maxkh.o`)? Aus dem Screenshot (eigener Profilname oben) ablesen. Nicht eindeutig: Max per Popup fragen, nicht raten.
 2. Usernames und Anzeigenamen lesen. Status wie im Screenshot: `Gefolgt` oder `Angefragt`.
 3. Abgleich: steht der Username schon in Accounts!A oder in Steuerung!A17:A? Dann nicht neu anlegen, in der Meldung als Duplikat nennen.
-4. **Aussortieren** (kommt in „Nicht anschreiben“, nicht in Accounts):
-   - minderjährig oder Verdacht darauf (Geburtsjahr ab 2008 im Namen wie `_09`, `2011`, Schüler-Hinweise, Kinderbild). **Im Zweifel immer aussortieren**, nie einen möglichen Minderjährigen anschreiben.
-   - Frau, kein Deutsch, kein Kampfsport-Bezug.
+4. **Aussortieren** (kommt in „Nicht anschreiben“, nicht in Accounts), **nur ein Grund (Max, 01.12.2026): unter 18.**
+   - minderjährig oder Verdacht darauf (Geburtsjahr ab 2008 im Namen wie `_08`, `_09`, `2011`, Alter unter 18 in der Bio, Schüler-Hinweise, Kinderbild). **Im Zweifel immer aussortieren**, nie einen möglichen Minderjährigen anschreiben.
+   - Frau, kein Deutsch, kein Kampfsport-Bezug, Fitness statt Kampfsport: **kein** Ausschlussgrund mehr, die bekommen eine DM. Nicht mehr per Popup nachfragen.
    - Grund in B, Account in C, heutiges Serial in D.
 5. Vorname in E als gängiger Spitzname (Alexander → Alex, Maximilian → Max, Florian → Flo, Nicolas → Nico, Christian → Chris, Samuel → Sam, Oliver → Olli, Manuel → Manu, Fabian → Fabi, Leonardo → Leo). Kurze Namen bleiben (Lukas, Jonas). Kyrillisch transliterieren (Марко → Marko). Leer lassen bei Fantasienamen, Nachnamen, Emojis, unsicher: dann steht automatisch „Bro“.
 6. Anhängen ab nächster freier Zeile: A `'username`, B Name, C Status, D heutiges Serial, E Vorname, **F frei lassen**, G Account. Verlauf: `Hinzugefügt als <Status> (<Account>)`.
