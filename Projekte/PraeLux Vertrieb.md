@@ -16,6 +16,9 @@ Max startet als Vertriebspartner bei der PraeLux Gesellschaft für Investmentber
 - Be Obsessed bleibt getrennt. Mandantengewinnung läuft über einen eigenen, geprüften Auftritt.
 - GEWO: Finanzvermittlung ist noch nicht geklärt.
 
+> [!info] Gewerbe (12.12.2026)
+> Ummelden statt neu anmelden, Rolle Tippgeber, nicht Makler. Schritte, Text und Fehler im Kurs: [[Gewerbe auf PraeLux ummelden (Anleitung)]].
+
 ## Vor dem ersten Kundengespräch klären
 
 - [ ] GEWO: Finanzvermittlung als Nebentätigkeit genehmigen lassen. Die Genehmigung vom 23.09.2026 nennt eine andere Tätigkeit und ist widerruflich (§8.4).
