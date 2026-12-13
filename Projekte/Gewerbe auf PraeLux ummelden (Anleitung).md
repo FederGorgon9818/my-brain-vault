@@ -25,7 +25,8 @@ Grundlage: Kurs „Wachstum und Organisation“, Modul „Selbstständigkeit und
 2. [ ] **PraeLux schriftlich fragen:** Reicht ein umgemeldetes Gewerbe mit mehreren Tätigkeiten, oder verlangt ihr einen eigenen Gewerbeschein?
 3. [ ] **VG Oberneuching** (08123 9326-60, info@vg-oberneuching.de): GewA 2 einreichen, Gebühr erfragen (Erding nimmt 30 €, VG nicht bestätigt).
 4. [ ] **ELSTER:** kein neuer Fragebogen geplant, nur kurze Nachricht ans Finanzamt Erding: neue Tätigkeit, Startdatum, grobe Gewinnerwartung, Kleinunternehmer bleibt.
-5. [ ] **Ab mehr als 633 € Gewinn im Monat (2027):** Rentenversicherung klären, Antrag V0050 innerhalb von 3 Monaten.
+5. [ ] **V0050 noch nicht stellen.** Kein Antrag in Vault oder web.de gefunden (Stand 13.12.2026). Erst nötig, wenn der Gewinn absehbar regelmäßig über 633 € im Monat liegt (2027), dann innerhalb von 3 Monaten (§ 6 Abs. 4 SGB VI).
+6. [ ] **Text fürs Formular erst beim Einreichen festlegen:** nachsehen, ob E8, FN1 und FN2 dann noch leben.
 
 ## Text für das Feld Tätigkeit
 
@@ -57,6 +58,17 @@ Weitere Felder: Nebenerwerb ja, eigene Wohnanschrift (nie die von PraeLux), kein
 1. **„Getrenntes Gewerbe sichert die Umsatzsteuerbefreiung.“** Für die Umsatzsteuer gibt es je Person nur ein Unternehmen (§ 2 Abs. 1 Satz 2 UStG), egal wie viele Gewerbescheine. Die Befreiung nach § 4 Nr. 11 hängt am einzelnen Umsatz.
 2. **„Tippgeber sind umsatzsteuerfrei.“** Für Tippgeber, die keine Vermittler sind, laut IWW grundsätzlich nicht. Max schützt die Kleinunternehmerregelung (Vorjahr bis 25.000 €, laufendes Jahr bis 100.000 €).
 3. **„Hauptjob drückt dich unter 80 %, deshalb keine Rentenversicherungspflicht.“** Das BSG sagt: Der Arbeitgeber zählt nicht als zweiter Auftraggeber (B 12 R 7/08 R). Frei ist Max nur, solange der Gewinn geringfügig bleibt: 603 € im Monat 2026, 633 € 2027 (Mindestlohn 13,90 € und 14,60 € × 130 / 3).
+
+## Welche Grenze wofür gilt (13.12.2026)
+
+Die 603 € (2027: 633 €) im Monat gelten **nur für die Rentenversicherung**, nicht fürs Finanzamt.
+
+| Thema | Grenze | Heißt für Max |
+|---|---|---|
+| Rentenversicherung | Gewinn 603 € im Monat 2026, 633 € 2027 | darunter frei, V0050 nicht nötig |
+| Einkommensteuererklärung | mehr als 410 € Nebengewinn **im Jahr** (§ 46 Abs. 2 Nr. 1 EStG) | darüber Pflicht. Für 2026 trotz Verlust abgeben, bis 31.07.2027, weil der Verlust gegen das Gehalt zählt |
+| Umsatzsteuer auf eigene Provisionen | Kleinunternehmer: 25.000 € Vorjahr, 100.000 € laufendes Jahr | keine Steuer auf Provisionen |
+| Umsatzsteuer auf Auslandskäufe (§ 13b) | **keine Untergrenze** (§ 18 Abs. 4a UStG) | Oktober-Kauf FFN offen, rund 49,61 €, spätestens 11.01.2027 (AP489). Das Finanzamt-Schreiben nennt den Monat, dann schon überfällig |
 
 ## Grenze der Rolle
 
