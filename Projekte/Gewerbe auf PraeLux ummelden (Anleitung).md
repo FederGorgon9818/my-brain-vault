@@ -4,47 +4,79 @@ tags:
   - praelux
   - steuer
 erstellt: 2026-12-12
-status: Empfehlung steht, wartet auf GEWO-Genehmigung und Entscheidung Max
+status: Weg steht (eigenes PraeLux-Gewerbe), wartet auf GEWO-Genehmigung
 ---
 # Gewerbe auf PraeLux ummelden (Anleitung)
 
 ⬅️ [[PraeLux Vertrieb]] · [[PraeLux Akademie]] · [[Fragen an Steuerberater (Gründung)]]
 
-Grundlage: Kurs „Wachstum und Organisation“, Modul „Selbstständigkeit und Steuern“ (alle vier Lektionen am 12.12.2026 gelesen, eigene Worte), Gesetzestexte aus `C:\Claude\buero\Steuerwissen\Gesetze`, Quellen unten. Keine Steuerberatung, Dr. Hahn oder Freundin kurz draufschauen lassen.
+Grundlage: Kurs „Wachstum und Organisation“, Modul „Selbstständigkeit und Steuern“ (alle vier Lektionen, Texte und Videotranskripte, gelesen am 12. und 13.12.2026, eigene Worte; die zwei PDF-Anhänge nicht geöffnet), Gesetzestexte aus `C:\Claude\buero\Steuerwissen\Gesetze`, Quellen unten. Keine Steuerberatung, Dr. Hahn oder Freundin kurz draufschauen lassen.
 
-## Ergebnis
+## Ergebnis (geändert am 13.12.2026)
 
-- **Bestehendes Gewerbe ummelden (Formular GewA 2), kein zweites anmelden.**
-- **Als Erweiterung**, solange die Prop-Konten noch laufen. Sind sie zu, reicht der reine Wechsel auf den PraeLux-Text.
-- **Kein Zeitdruck wegen Jahresende.** Das Gewerbe besteht seit 01.10.2026, Kosten sind schon absetzbar. Ummelden muss man zum echten Start der Tätigkeit (§ 14 GewO).
-- **Rolle ist Tippgeber / Empfehlungsgeber, nicht Makler.** So steht es im Kurs und im Vertragsnamen.
+Max will später **beides parallel** und es so machen wie PraeLux. Damit gilt:
+
+- **Eigenes, zweites Gewerbe nur für PraeLux anmelden (Formular GewA 1).** Das bestehende bleibt, wie es ist. Das ist die Empfehlung von PraeLux („Option A“). Die Empfehlung vom 12.12. (ummelden) ist damit ersetzt.
+- **Steuerlich bringt die Trennung bei der Einkommensteuer nichts und kostet nichts:** Gewinn und Verlust aus beiden Gewerben und das Gehalt werden im selben Jahr zusammengerechnet (§ 2 EStG). Der Vorteil ist Ordnung: eigener Schein, eigene Rechnung, später einzeln abmeldbar, V0050 klar zuordenbar.
+- **Kleinunternehmer bleibt.** Nicht auf Regelbesteuerung wechseln, obwohl das neue Video es zeigt (siehe unten).
+- **Kein Zeitdruck wegen Jahresende.** Anmelden zum echten Start (§ 14 GewO).
+- **Rolle ist Tippgeber, nicht Makler.**
 
 ## Reihenfolge
 
 1. [ ] **GEWO:** Nebentätigkeit neu genehmigen lassen. Die Genehmigung vom 23.09.2026 deckt nur Software und Dienstleistungen für ausländische Auftraggeber, 8 Std./Woche.
-2. [ ] **PraeLux schriftlich fragen:** Reicht ein umgemeldetes Gewerbe mit mehreren Tätigkeiten, oder verlangt ihr einen eigenen Gewerbeschein?
-3. [ ] **VG Oberneuching** (08123 9326-60, info@vg-oberneuching.de): GewA 2 einreichen, Gebühr erfragen (Erding nimmt 30 €, VG nicht bestätigt).
-4. [ ] **ELSTER:** kein neuer Fragebogen geplant, nur kurze Nachricht ans Finanzamt Erding: neue Tätigkeit, Startdatum, grobe Gewinnerwartung, Kleinunternehmer bleibt.
-5. [ ] **V0050 noch nicht stellen.** Kein Antrag in Vault oder web.de gefunden (Stand 13.12.2026). Erst nötig, wenn der Gewinn absehbar regelmäßig über 633 € im Monat liegt (2027), dann innerhalb von 3 Monaten (§ 6 Abs. 4 SGB VI).
-6. [ ] **Text fürs Formular erst beim Einreichen festlegen:** nachsehen, ob E8, FN1 und FN2 dann noch leben.
+2. [ ] **PraeLux schriftlich fragen:** Rechnet ihr mich als Kleinunternehmer ohne Umsatzsteuer ab? (Text unten)
+3. [ ] **VG Oberneuching** (08123 9326-60, info@vg-oberneuching.de): zweites Gewerbe mit GewA 1 anmelden, Gebühr erfragen (Erding nimmt 30 €, VG nicht bestätigt). Besteht das Amt auf einer Erweiterung, ist das steuerlich gleichwertig.
+4. [ ] **ELSTER:** Fragebogen zur steuerlichen Erfassung für den neuen Betrieb (§ 138 Abs. 1b AO). Vorhandene Steuernummer angeben, bisheriges Gewerbe mit Ja eintragen, Kleinunternehmer wie bisher.
+5. [ ] **Getrennt aufzeichnen:** je Gewerbe eigene Liste und eigene EÜR, am besten eigenes Unterkonto. Ob das Finanzamt zwei EÜR will, Dr. Hahn bestätigen lassen.
+6. [ ] **V0050 noch nicht stellen.** Auch PraeLux sagt: nebenberuflich nicht nötig. Neu prüfen, sobald der Gewinn absehbar regelmäßig über 633 € im Monat liegt (2027), dann innerhalb von 3 Monaten.
+
+**Text an PraeLux:**
+> Hallo, ich melde ein eigenes Gewerbe als Tippgeber an und bin Kleinunternehmer nach § 19 UStG. Im neuen Video heißt es, ab Oktober 2026 seien alle umsatzsteuerpflichtig. Könnt ihr mir schriftlich bestätigen, dass ihr meine Provisionen ohne Umsatzsteuer abrechnet? Braucht ihr dafür etwas von mir?
+
+## Was PraeLux vorschlägt und was davon passt (13.12.2026)
+
+| Thema | PraeLux | Für Max |
+|---|---|---|
+| Gewerbe | eigenes, separates Gewerbe, nichts vermischen | übernehmen |
+| Fragebogen | Kleinunternehmer, EÜR, Nebenerwerb | übernehmen, aber ehrliche Angaben zu altem Gewerbe und Gewinn |
+| Rentenversicherung (Text) | nebenberuflich kein V0050 nötig | passt, aber nur solange der Gewinn klein ist |
+| Rentenversicherung (Video) | Frage nach dem Gewinn immer mit Nein beantworten, Frage zum Auftraggeber leer lassen | **nicht nachmachen.** Falsche oder unvollständige Auskunft: Geldbuße bis 2.500 € (§ 196, § 320 SGB VI) |
+| Umsatzsteuer (Video) | ab Oktober 2026 alle umsatzsteuerpflichtig, Wechsel zur Regelbesteuerung ankreuzen | **nicht ankreuzen**, solange Max unter den Grenzen liegt |
+| Umsatzsteuer (Text zum V0050) | Kleinunternehmer reicht für Einsteiger oft aus | passt |
+| Voranmeldung | je Quartal, Kz 48 steuerfreie und Kz 81 steuerpflichtige Provisionen, keine Vorsteuer | erst nach dem Ende der Kleinunternehmerregelung |
+| Auslandsrechnungen (§ 13b) | EU: Zeile 30, Kz 46/47. Drittland: Zeile 32, Kz 84/85 | gilt auch für Kleinunternehmer (§ 18 Abs. 4a UStG) |
+
+**Warum nicht auf Regelbesteuerung wechseln:** Der Verzicht bindet 5 Jahre (§ 19 Abs. 3 UStG) und gilt für beide Gewerbe zusammen. Vorsteuer brächte wenig, bei steuerfreien Provisionen ist sie ausgeschlossen (§ 15 Abs. 2 UStG), und PraeLux macht sie selbst bewusst nicht geltend. Wichtig: Weist die FKS-Abrechnung Umsatzsteuer aus, sofort schriftlich widersprechen (§ 14 Abs. 2 und § 14c UStG), sonst kann Max sie schulden.
+
+## Ausgaben absetzen
+
+Beide Gewerbe zählen gleich. Entscheidend ist: betrieblich veranlasst, Beleg da, dem richtigen Gewerbe zugeordnet. Als Kleinunternehmer zählt der Bruttobetrag.
+
+| Ausgabe | Wie |
+|---|---|
+| Software, KI-Abos, LinkedIn, Anmeldegebühr, Fortbildung | voll, soweit betrieblich |
+| Laptop, Handy, Monitor | nur betrieblicher Anteil. Bis 800 € netto sofort (§ 6 Abs. 2 EStG), Computer auch darüber über 1 Jahr Nutzungsdauer (BMF 22.02.2022, Zweitquelle) |
+| Fahrten zu Terminen | in der Regel 0,30 € je km (nicht nachgeschlagen), Datum, Ziel, Anlass notieren |
+| Geschäftsessen | 70 %, mit Ort, Tag, Teilnehmern, Anlass (§ 4 Abs. 5 Nr. 2 EStG) |
+| Arbeit zu Hause | 6 € je Tag, höchstens 1.260 € im Jahr, **einmal für Job und beide Gewerbe zusammen**. Wohnen bei den Eltern: offen |
+| Anzug, normale Kleidung | nein (§ 12 EStG) |
+
+Gemeinsam genutztes (Handy, Laptop) nach einem festen Schlüssel aufteilen, nie doppelt ansetzen. Ausgaben senken die Steuer nur um den eigenen Steuersatz, also nichts nur zum Absetzen kaufen.
+
+**Wenn es größer wird:** Gewerbesteuer erst über 24.500 € Gewinn je Betrieb. Zwei wirklich verschiedene Betriebe haben je einen eigenen Freibetrag ([Deutsche Handwerks Zeitung](https://www.deutsche-handwerks-zeitung.de/?p=137683)), das Finanzamt prüft die Trennung. Über 25.000 € Umsatz im Vorjahr endet die Kleinunternehmerregelung, beide Gewerbe zählen zusammen.
 
 ## Text für das Feld Tätigkeit
 
-**Erweiterung (Konten laufen noch):**
-> Tippgeber für Finanzdienstleistungen (Herstellung von Kontakten, keine erlaubnispflichtige Vermittlung oder Beratung); Entwicklung und Betrieb automatisierter Software zur Analyse von Finanzmarktdaten und zur Erstellung von Handelsstrategien; Softwareentwicklung und IT-Dienstleistungen
+> Tippgeber für Finanzdienstleistungen ohne beratende Funktion, keine erlaubnispflichtigen Tätigkeiten
 
-Den restlichen bisherigen Text vom Gewerbeschein dahinter übernehmen.
+Nicht den zweiten Wortlaut aus dem Kurs nehmen („Finanzdienstleistungsvermittlung“), Vermittlung braucht eine Erlaubnis. Weitere Felder: Nebenerwerb ja, eigene Wohnanschrift (nie die von PraeLux), keine Beschäftigten, Erlaubnis nein, Art „Sonstiges“.
 
-**Reiner Wechsel (Konten zu):**
-> Tippgeber für Finanzdienstleistungen (Herstellung von Kontakten, keine erlaubnispflichtige Vermittlung oder Beratung)
-
-Weitere Felder: Nebenerwerb ja, eigene Wohnanschrift (nie die von PraeLux), keine Beschäftigten, Erlaubnis nein, Art „Sonstiges“.
-
-## Was die Videos zeigen und was für Max gilt
+## Fragebogen und Gewerbeanmeldung: Feld für Feld
 
 | PraeLux-Kurs | Für Max |
 |---|---|
-| Neue Steuernummer beantragen | Nein, hat er seit November |
+| Neue Steuernummer beantragen | Vorhandene angeben, das Finanzamt entscheidet, ob es eine zweite vergibt |
 | „In den letzten 5 Jahren ein Gewerbe?“ Nein | Wäre falsch, Gewerbe läuft seit 01.10.2026 |
 | Tätigkeit: Tippgeber bzw. Promotion für Finanzdienstleistungen, keine erlaubnispflichtigen Tätigkeiten | Übernehmen |
 | Nebenerwerb, Wohnanschrift, keine Angestellten, EÜR | Passt, steht schon so |

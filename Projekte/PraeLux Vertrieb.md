@@ -16,8 +16,8 @@ Max startet als Vertriebspartner bei der PraeLux Gesellschaft für Investmentber
 - Be Obsessed bleibt getrennt. Mandantengewinnung läuft über einen eigenen, geprüften Auftritt.
 - GEWO: Finanzvermittlung ist noch nicht geklärt.
 
-> [!info] Gewerbe (12.12.2026)
-> Ummelden statt neu anmelden, Rolle Tippgeber, nicht Makler. Schritte, Text und Fehler im Kurs: [[Gewerbe auf PraeLux ummelden (Anleitung)]].
+> [!info] Gewerbe (13.12.2026)
+> Eigenes zweites Gewerbe nur für PraeLux, Kleinunternehmer bleibt, Rolle Tippgeber, nicht Makler. Schritte, Text, Ausgaben und Fehler im Kurs: [[Gewerbe auf PraeLux ummelden (Anleitung)]].
 
 ## Vor dem ersten Kundengespräch klären
 
